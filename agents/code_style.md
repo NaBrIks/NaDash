@@ -1,5 +1,7 @@
 # Source code style
 
+> **Authoritative (`STOP`):** Read this specification before writing or formatting C/C++ in `NaDash`. Human-facing bilingual guide: [`readme_code_style.md`](../docs/readme_code_style.md) ([Russian](../docs/readme_code_style.ru.md)).
+
 ## Automatic formatting
 
 Use Uncrustify 0.83.0_f with the root `uncrustify.cfg`.
